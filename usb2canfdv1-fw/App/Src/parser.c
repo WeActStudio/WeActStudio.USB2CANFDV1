@@ -30,7 +30,7 @@
 #include "bootloader.h"
 #endif
 
-#define SLCAN_VERSION       "VW1K8-PRE4"
+#define SLCAN_VERSION       "VW1K8-PRE5"
 #define SLCAN_SW_VERSION    "2.4.0"
 #define SLCAN_RET_OK        ((uint8_t*)"\r")
 #define SLCAN_RET_ERR       ((uint8_t*)"\a")
