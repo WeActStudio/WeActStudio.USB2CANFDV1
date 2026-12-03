@@ -16,6 +16,7 @@ Python test scripts for SLCAN device with CAN FD support.
 
 1. Store this repository under "test" directory
 1. Connect the host and the device
+1. The device should run a DEBUG build
 1. The device should not be connected to another CAN device
 1. The CAN bus should be equipped with two terminal resisters
 1. Search the device and get the device name (ex. COMX or ttyACMX)

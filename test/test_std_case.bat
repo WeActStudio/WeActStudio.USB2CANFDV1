@@ -1,5 +1,11 @@
 @echo off
 
+:: Check the build type
+echo.
+echo.
+echo Checking build type
+python test\tool_check_debug_build.py
+
 :: Restore default setup
 echo.
 echo.

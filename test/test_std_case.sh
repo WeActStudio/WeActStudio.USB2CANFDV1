@@ -3,6 +3,12 @@
 # Set permission for USB port
 sudo chmod 666 /dev/ttyACM0
 
+# Check the build type
+echo ""
+echo ""
+echo "Checking build type"
+python3 test/tool_check_debug_build.py
+
 # Restore default setup
 echo ""
 echo ""
