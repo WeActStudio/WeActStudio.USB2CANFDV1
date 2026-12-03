@@ -3,7 +3,8 @@
 from device_under_test import DeviceUnderTest
 
 # Tool to print the version, serial number, unique ID and CAN information
-# of the device (V, v, N, n, I and i), and to warn when the device does not run a DEBUG build.
+# of the device (V, N, I, v, n and i),
+# and to warn when the device does not run a DEBUG build.
 # Many standard test cases use the test-mode commands (=, +, -, ~ etc.),
 # which a release build rejects with BELL.
 
@@ -12,7 +13,7 @@ def main():
     dut.open()
     dut.setup()
 
-    for cmd in (b"V\r", b"v\r", b"N\r", b"n\r", b"I\r", b"i\r"):
+    for cmd in (b"V\r", b"N\r", b"I\r", b"v\r", b"n\r", b"i\r"):
         dut.send(cmd)
         print(dut.receive().decode(errors="replace").strip())
 
