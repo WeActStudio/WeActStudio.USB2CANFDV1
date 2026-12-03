@@ -3,11 +3,11 @@
 # Set permission for USB port
 sudo chmod 666 /dev/ttyACM0
 
-# Check the build type
+# Print device information
 echo ""
 echo ""
-echo "Checking build type"
-python3 test/tool_check_debug_build.py
+echo "Printing device information"
+python3 test/tool_device_info.py
 
 # Restore default setup
 echo ""

@@ -1,10 +1,10 @@
 @echo off
 
-:: Check the build type
+:: Print device information
 echo.
 echo.
-echo Checking build type
-python test\tool_check_debug_build.py
+echo Printing device information
+python test\tool_device_info.py
 
 :: Restore default setup
 echo.
